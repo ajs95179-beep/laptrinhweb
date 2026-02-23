@@ -1,22 +1,43 @@
 package laptrinhweb.entity;
 
 public class BuildingEntity {
+    Long id;
 	String name;
 	int floorarea;
-	String disttrictid;
+	int districtid;
 	String ward;
 	String street;
+	String structure;
 	int numberofbasement;
-	String direction;
-	int word_area;
-	int word_arrival;
-	int renral_price_from;
-	int renral_price_comes;
-	String manager_name;
-	String managerphone_name;
-	String staff_in_charge;
-	int sort;
-	
+	String indection;
+	String level;
+	int rentprice;
+	long rentpricedescription;
+	String servicefee;
+	String carfee;
+	String motorbikefee;
+	String overtimefee;
+	String warterfee;
+	String electrictyfee;
+	String deposit;
+	String payment;
+	String renttime;
+	String decorationtime;
+	double brokeragefee;
+	String note;
+	String linkofbuilding;
+	String map;
+	String image;
+	String createddate;
+	String modifileddate;
+	String createdby;
+	String modifiledby;
+	public Long getId() {
+		return id;
+	}
+	public void setId(Long id) {
+		this.id = id;
+	}
 	public String getName() {
 		return name;
 	}
@@ -29,11 +50,11 @@ public class BuildingEntity {
 	public void setFloorarea(int floorarea) {
 		this.floorarea = floorarea;
 	}
-	public String getDisttrictid() {
-		return disttrictid;
+	public int getDistrictid() {
+		return districtid;
 	}
-	public void setDisttrictid(String disttrictid) {
-		this.disttrictid = disttrictid;
+	public void setDisttrictid(int districtid) {
+		this.districtid = districtid;
 	}
 	public String getWard() {
 		return ward;
@@ -47,65 +68,155 @@ public class BuildingEntity {
 	public void setStreet(String street) {
 		this.street = street;
 	}
+	public String getStructure() {
+		return structure;
+	}
+	public void setStructure(String structure) {
+		this.structure = structure;
+	}
 	public int getNumberofbasement() {
 		return numberofbasement;
 	}
 	public void setNumberofbasement(int numberofbasement) {
 		this.numberofbasement = numberofbasement;
 	}
-	public String getDirection() {
-		return direction;
+	public String getIndection() {
+		return indection;
 	}
-	public void setDirection(String direction) {
-		this.direction = direction;
+	public void setIndection(String indection) {
+		this.indection = indection;
 	}
-	public int getWord_area() {
-		return word_area;
+	public String getLevel() {
+		return level;
 	}
-	public void setWord_area(int word_area) {
-		this.word_area = word_area;
+	public void setLevel(String level) {
+		this.level = level;
 	}
-	public int getWord_arrival() {
-		return word_arrival;
+	public int getRentprice() {
+		return rentprice;
 	}
-	public void setWord_arrival(int word_arrival) {
-		this.word_arrival = word_arrival;
+	public void setRentprice(int rentprice) {
+		this.rentprice = rentprice;
 	}
-	public int getRenral_price_from() {
-		return renral_price_from;
+	public long getRentpricedescription() {
+		return rentpricedescription;
 	}
-	public void setRenral_price_from(int renral_price_from) {
-		this.renral_price_from = renral_price_from;
+	public void setRentpricedescription(long rentpricedescription) {
+		this.rentpricedescription = rentpricedescription;
 	}
-	public int getRenral_price_comes() {
-		return renral_price_comes;
+	public String getServicefee() {
+		return servicefee;
 	}
-	public void setRenral_price_comes(int renral_price_comes) {
-		this.renral_price_comes = renral_price_comes;
+	public void setServicefee(String servicefee) {
+		this.servicefee = servicefee;
 	}
-	public String getManager_name() {
-		return manager_name;
+	public String getCarfee() {
+		return carfee;
 	}
-	public void setManager_name(String manager_name) {
-		this.manager_name = manager_name;
+	public void setCarfee(String carfee) {
+		this.carfee = carfee;
 	}
-	public String getManagerphone_name() {
-		return managerphone_name;
+	public String getMotorbikefee() {
+		return motorbikefee;
 	}
-	public void setManagerphone_name(String managerphone_name) {
-		this.managerphone_name = managerphone_name;
+	public void setMotorbikefee(String motorbikefee) {
+		this.motorbikefee = motorbikefee;
 	}
-	public String getStaff_in_charge() {
-		return staff_in_charge;
+	public String getOvertimefee() {
+		return overtimefee;
 	}
-	public void setStaff_in_charge(String staff_in_charge) {
-		this.staff_in_charge = staff_in_charge;
+	public void setOvertimefee(String overtimefee) {
+		this.overtimefee = overtimefee;
 	}
-	public int getSort() {
-		return sort;
+	public String getWarterfee() {
+		return warterfee;
 	}
-	public void setSort(int sort) {
-		this.sort = sort;
+	public void setWarterfee(String warterfee) {
+		this.warterfee = warterfee;
+	}
+	public String getElectrictyfee() {
+		return electrictyfee;
+	}
+	public void setElectrictyfee(String electrictyfee) {
+		this.electrictyfee = electrictyfee;
+	}
+	public String getDeposit() {
+		return deposit;
+	}
+	public void setDeposit(String deposit) {
+		this.deposit = deposit;
+	}
+	public String getPayment() {
+		return payment;
+	}
+	public void setPayment(String payment) {
+		this.payment = payment;
+	}
+	public String getRenttime() {
+		return renttime;
+	}
+	public void setRenttime(String renttime) {
+		this.renttime = renttime;
+	}
+	public String getDecorationtime() {
+		return decorationtime;
+	}
+	public void setDecorationtime(String decorationtime) {
+		this.decorationtime = decorationtime;
+	}
+	public double getBrokeragefee() {
+		return brokeragefee;
+	}
+	public void setBrokeragefee(double brokeragefee) {
+		this.brokeragefee = brokeragefee;
+	}
+	public String getNote() {
+		return note;
+	}
+	public void setNote(String note) {
+		this.note = note;
+	}
+	public String getLinkofbuilding() {
+		return linkofbuilding;
+	}
+	public void setLinkofbuilding(String linkofbuilding) {
+		this.linkofbuilding = linkofbuilding;
+	}
+	public String getMap() {
+		return map;
+	}
+	public void setMap(String map) {
+		this.map = map;
+	}
+	public String getImage() {
+		return image;
+	}
+	public void setImage(String image) {
+		this.image = image;
+	}
+	public String getCreateddate() {
+		return createddate;
+	}
+	public void setCreateddate(String createddate) {
+		this.createddate = createddate;
+	}
+	public String getModifileddate() {
+		return modifileddate;
+	}
+	public void setModifileddate(String modifileddate) {
+		this.modifileddate = modifileddate;
+	}
+	public String getCreatedby() {
+		return createdby;
+	}
+	public void setCreatedby(String createdby) {
+		this.createdby = createdby;
+	}
+	public String getModifiledby() {
+		return modifiledby;
+	}
+	public void setModifiledby(String modifiledby) {
+		this.modifiledby = modifiledby;
 	}
 	
 	
@@ -113,5 +224,10 @@ public class BuildingEntity {
 	
 	
 	
-
+	
 }
+	
+	
+	
+	
+	

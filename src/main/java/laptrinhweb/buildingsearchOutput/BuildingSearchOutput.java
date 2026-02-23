@@ -2,22 +2,17 @@ package laptrinhweb.buildingsearchOutput;
 
 public class BuildingSearchOutput {
 	String name;
-	int floorarea;
-	String disttrictid;
+	Integer floorarea;
+	String districtid;
 	String ward;
 	String street;
-	int numberofbasement;
+	Integer numberofbasement;
 	String direction;
-	int word_area;
-	int word_arrival;
-	int renral_price_from;
-	int renral_price_comes;
-	String manager_name;
-	String managerphone_name;
-	String staff_in_charge;
-	int sort;
-	
-	
+	String level;
+	Integer rentprice;
+	String role;
+	String user;
+	String renttype;
 	public String getName() {
 		return name;
 	}
@@ -31,10 +26,10 @@ public class BuildingSearchOutput {
 		this.floorarea = floorarea;
 	}
 	public String getDisttrictid() {
-		return disttrictid;
+		return districtid;
 	}
-	public void setDisttrictid(String disttrictid) {
-		this.disttrictid = disttrictid;
+	public void setDisttrictid(String districtid) {
+		this.districtid = districtid;
 	}
 	public String getWard() {
 		return ward;
@@ -60,54 +55,53 @@ public class BuildingSearchOutput {
 	public void setDirection(String direction) {
 		this.direction = direction;
 	}
-	public int getWord_area() {
-		return word_area;
+	public String getLevel() {
+		return level;
 	}
-	public void setWord_area(int word_area) {
-		this.word_area = word_area;
+	public void setLevel(String level) {
+		this.level = level;
 	}
-	public int getWord_arrival() {
-		return word_arrival;
+	public int getRentprice() {
+		return rentprice;
 	}
-	public void setWord_arrival(int word_arrival) {
-		this.word_arrival = word_arrival;
+	public void setRentprice(int rentprice) {
+		this.rentprice = rentprice;
 	}
-	public int getRenral_price_from() {
-		return renral_price_from;
+	public String getRole() {
+		return role;
 	}
-	public void setRenral_price_from(int renral_price_from) {
-		this.renral_price_from = renral_price_from;
+	public void setRole(String role) {
+		this.role = role;
 	}
-	public int getRenral_price_comes() {
-		return renral_price_comes;
+	public String getUser() {
+		return user;
 	}
-	public void setRenral_price_comes(int renral_price_comes) {
-		this.renral_price_comes = renral_price_comes;
+	public void setUser(String user) {
+		this.user = user;
 	}
-	public String getManager_name() {
-		return manager_name;
+	public String getRenttype() {
+		return renttype;
 	}
-	public void setManager_name(String manager_name) {
-		this.manager_name = manager_name;
+	public void setRenttype(String renttype) {
+		this.renttype = renttype;
 	}
-	public String getManagerphone_name() {
-		return managerphone_name;
+	public String getDistrictid() {
+		return districtid;
 	}
-	public void setManagerphone_name(String managerphone_name) {
-		this.managerphone_name = managerphone_name;
+	public void setDistrictid(String districtid) {
+		this.districtid = districtid;
 	}
-	public String getStaff_in_charge() {
-		return staff_in_charge;
+	public void setFloorarea(Integer floorarea) {
+		this.floorarea = floorarea;
 	}
-	public void setStaff_in_charge(String staff_in_charge) {
-		this.staff_in_charge = staff_in_charge;
+	public void setNumberofbasement(Integer numberofbasement) {
+		this.numberofbasement = numberofbasement;
 	}
-	public int getSort() {
-		return sort;
+	public void setRentprice(Integer rentprice) {
+		this.rentprice = rentprice;
 	}
-	public void setSort(int sort) {
-		this.sort = sort;
-	}
+
+	
 	
 	
 	
