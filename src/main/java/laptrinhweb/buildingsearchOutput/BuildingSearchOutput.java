@@ -3,16 +3,21 @@ package laptrinhweb.buildingsearchOutput;
 public class BuildingSearchOutput {
 	String name;
 	Integer floorarea;
+	String street;
 	String districtid;
 	String ward;
-	String street;
 	Integer numberofbasement;
 	String direction;
 	String level;
 	Integer rentprice;
-	String role;
-	String user;
-	String renttype;
+	String buildingtype;
+	
+	public String getBuildingtype() {
+		return buildingtype;
+	}
+	public void setBuildingtype(String buildingtype) {
+		this.buildingtype = buildingtype;
+	}
 	public String getName() {
 		return name;
 	}
@@ -67,24 +72,6 @@ public class BuildingSearchOutput {
 	public void setRentprice(int rentprice) {
 		this.rentprice = rentprice;
 	}
-	public String getRole() {
-		return role;
-	}
-	public void setRole(String role) {
-		this.role = role;
-	}
-	public String getUser() {
-		return user;
-	}
-	public void setUser(String user) {
-		this.user = user;
-	}
-	public String getRenttype() {
-		return renttype;
-	}
-	public void setRenttype(String renttype) {
-		this.renttype = renttype;
-	}
 	public String getDistrictid() {
 		return districtid;
 	}
@@ -99,8 +86,10 @@ public class BuildingSearchOutput {
 	}
 	public void setRentprice(Integer rentprice) {
 		this.rentprice = rentprice;
+	
 	}
-
+	
+	
 	
 	
 	

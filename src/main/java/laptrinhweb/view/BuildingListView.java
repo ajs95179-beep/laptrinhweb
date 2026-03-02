@@ -7,55 +7,41 @@ import laptrinhweb.buildingsearchinput.BuildingSearchInput;
 import laptrinhweb.controller.BuildingController;
 
 public class BuildingListView {
-public static void main(String[] args) {
-	String name= null;
-	Integer floorarea =null ;
-	String street=null;
-	String districtid=null;
-	String ward=null;
-	Integer numberofbasement=null;
-	String direction=null;
-	String level=null;
-	Integer rentprice=null;
-	String role=null;
-    String user=null;
-	String renttype=null;
-	BuildingSearchInput buildingSearch= new BuildingSearchInput();
-	buildingSearch.setName(name);
-	buildingSearch.setStreet(street);
-	buildingSearch.setFloorarea(floorarea);
-	buildingSearch.setWard(ward);
-	buildingSearch.setDistrictid(districtid);
-	buildingSearch.setNumberofbasement(numberofbasement);
-	buildingSearch.setDirection(renttype);
-	buildingSearch.setLevel(level);
-	buildingSearch.setRentprice(rentprice);
-	buildingSearch.setRole(role);
-	buildingSearch.setUser(user);
-	buildingSearch.setRenttype(renttype);
-	
-	
-	BuildingController buildingController=new BuildingController();
-	List< BuildingSearchOutput> buildings = buildingController.findBuilding(buildingSearch);
-	for (BuildingSearchOutput item:buildings) {
-		System.out.println(item.getName());
-		System.out.println(item.getStreet());
-		System.out.println(item.getDirection());
-		System.out.println(item.getFloorarea());
-		System.out.println(item.getNumberofbasement());
-		System.out.println(item.getWard());
-		System.out.println(item.getDistrictid());
-		
-	
-	
-}	
-	
-	
+
+    public static void main(String[] args) {
+
+        
+        BuildingSearchInput buildingSearch = new BuildingSearchInput();
+
+        buildingSearch.setName(null);
+        buildingSearch.setFloorarea(null);
+        buildingSearch.setStreet(null);
+        buildingSearch.setWard(null);
+        buildingSearch.setDistrictid(null);
+        buildingSearch.setDirection(null);  
+        buildingSearch.setNumberofbasement(null);
+        buildingSearch.setLevel(null);
+        buildingSearch.setRentprice(null);
+        buildingSearch.setBuildingtype(null);
+        BuildingController buildingController = new BuildingController();
+        List<BuildingSearchOutput> buildings = 
+                buildingController.findBuilding(buildingSearch);
+        for (BuildingSearchOutput item : buildings) {
+            System.out.println("Name: " + item.getName());
+            System.out.println("Floor Area: " + item.getFloorarea());
+            System.out.println("Ward: " + item.getWard());
+            System.out.println("District: " + item.getDistrictid());
+            System.out.println("Direction: " + item.getDirection());
+            System.out.println("Street: " + item.getStreet());
+            System.out.println("Number Of Basement: " + item.getNumberofbasement());
+            System.out.println("Level: " + item.getLevel());
+            System.out.println("Rent Price: " + item.getRentprice());
+            System.out.println("Building Type: " + item.getBuildingtype());
+  
+        }
+
+        if (buildings.isEmpty()) {
+            System.out.println("No building found!");
+        }
+    }
 }
-}
-	
-
-	
-
-
-

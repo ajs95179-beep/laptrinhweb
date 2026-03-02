@@ -1,15 +1,16 @@
 package laptrinhweb.entity;
 
 public class BuildingEntity {
-    Long id;
+     
+	Long id;
 	String name;
 	int floorarea;
-	int districtid;
+	String districtid;
 	String ward;
 	String street;
 	String structure;
 	int numberofbasement;
-	String indection;
+	String direction;
 	String level;
 	int rentprice;
 	long rentpricedescription;
@@ -32,6 +33,40 @@ public class BuildingEntity {
 	String modifileddate;
 	String createdby;
 	String modifiledby;
+	String user;
+	String role;
+	String buildingtype;
+	
+	public String getRole() {
+		return role;
+	}
+	public void setRole(String role) {
+		this.role = role;
+	}
+	public String getBuildingtype() {
+		return buildingtype;
+	}
+	public void setBuildingtype(String buildingtype) {
+		this.buildingtype = buildingtype;
+	}
+	public String getUser() {
+		return user;
+	}
+	public void setUser(String user) {
+		this.user = user;
+	}
+	public String getDistrictid() {
+		return districtid;
+	}
+	public void setDistrictid(String districtid) {
+		this.districtid = districtid;
+	}
+	public String getDirection() {
+		return direction;
+	}
+	public void setDirection(String direction) {
+		this.direction = direction;
+	}
 	public Long getId() {
 		return id;
 	}
@@ -50,12 +85,7 @@ public class BuildingEntity {
 	public void setFloorarea(int floorarea) {
 		this.floorarea = floorarea;
 	}
-	public int getDistrictid() {
-		return districtid;
-	}
-	public void setDisttrictid(int districtid) {
-		this.districtid = districtid;
-	}
+	
 	public String getWard() {
 		return ward;
 	}
@@ -80,12 +110,7 @@ public class BuildingEntity {
 	public void setNumberofbasement(int numberofbasement) {
 		this.numberofbasement = numberofbasement;
 	}
-	public String getIndection() {
-		return indection;
-	}
-	public void setIndection(String indection) {
-		this.indection = indection;
-	}
+	
 	public String getLevel() {
 		return level;
 	}
@@ -218,6 +243,7 @@ public class BuildingEntity {
 	public void setModifiledby(String modifiledby) {
 		this.modifiledby = modifiledby;
 	}
+	
 	
 	
 	
