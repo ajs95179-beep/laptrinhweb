@@ -5,7 +5,6 @@ public class BuildingEntity {
 	Long id;
 	String name;
 	int floorarea;
-	String districtid;
 	String ward;
 	String street;
 	String structure;
@@ -33,33 +32,43 @@ public class BuildingEntity {
 	String modifileddate;
 	String createdby;
 	String modifiledby;
-	String user;
-	String role;
-	String buildingtype;
-	
-	public String getRole() {
-		return role;
+    String districtName;
+    String district;
+    String renttype;
+    String fullname;
+    
+    
+    
+	public String getFullname() {
+		return fullname;
 	}
-	public void setRole(String role) {
-		this.role = role;
+
+	public void setFullname(String fullname) {
+		this.fullname = fullname;
 	}
-	public String getBuildingtype() {
-		return buildingtype;
+
+	public String getRenttype() {
+		return renttype;
 	}
-	public void setBuildingtype(String buildingtype) {
-		this.buildingtype = buildingtype;
+
+	public void setRenttype(String renttype) {
+		this.renttype = renttype;
 	}
-	public String getUser() {
-		return user;
+
+	public String getDistrict() {
+	return district;
+}
+
+public void setDistrict(String district) {
+	this.district = district;
+}
+
+	public String getDistrictName() {
+	    return districtName;
 	}
-	public void setUser(String user) {
-		this.user = user;
-	}
-	public String getDistrictid() {
-		return districtid;
-	}
-	public void setDistrictid(String districtid) {
-		this.districtid = districtid;
+
+	public void setDistrictName(String districtName) {
+	    this.districtName = districtName;
 	}
 	public String getDirection() {
 		return direction;

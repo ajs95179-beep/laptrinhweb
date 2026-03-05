@@ -8,14 +8,15 @@ public interface BuildingDao {
 	List<BuildingEntity>findBuilding(
 			String name,
 			Integer floorarea,
-		    String districtid,
+		    String district,
 			String ward,
 			String street,
 			Integer numberofbasement,
 			String direction,
 			String level,
 			Integer rentprice,
-			String buildingtype
+			String renttype,
+			String fullname
 			);
 
 };

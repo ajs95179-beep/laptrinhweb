@@ -4,23 +4,48 @@ public class BuildingSearchInput {
 
     private String name;
     private Integer floorarea;
-    private String districtid;
     private String ward;
     private String street;
     private Integer numberofbasement;
     private String direction;
     private String level;
     private Integer rentprice;
-    private String buildingtype;  
+    private String buildingtype; 
+    private String district;
+    private String renttype;
+    private String fullname;
 
-    public String getName() {
+    public String getFullname() {
+		return fullname;
+	}
+
+	public void setFullname(String fullname) {
+		this.fullname = fullname;
+	}
+
+	public String getRenttype() {
+		return renttype;
+	}
+
+	public void setRenttype(String renttype) {
+		this.renttype = renttype;
+	}
+
+	public String getDistrict() {
+		return district;
+	}
+
+	public void setDistrict(String district) {
+		this.district = district;
+	}
+
+	public String getName() {
         return name;
     }
 
     public void setName(String name) {
         this.name = name;
     }
-
     public Integer getFloorarea() {
         return floorarea;  
     }
@@ -28,15 +53,6 @@ public class BuildingSearchInput {
     public void setFloorarea(Integer floorarea) {
         this.floorarea = floorarea;
     }
-
-    public String getDistrictid() {
-        return districtid;
-    }
-
-    public void setDistrictid(String districtid) {
-        this.districtid = districtid;
-    }
-
     public String getWard() {
         return ward;
     }
