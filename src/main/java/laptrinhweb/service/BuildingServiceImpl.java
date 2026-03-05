@@ -26,6 +26,8 @@ public class BuildingServiceImpl implements BuildingService {
 			if (item.getRenttype() != null && !item.getRenttype().isEmpty()) {
 				String oldType = item.getRenttype();
 				outputs.setRenttype(BuildingTypeUtil.getType(oldType));
+				
+				
 				outputs.setName(item.getName());
 				outputs.setFloorarea(item.getFloorarea());
 				outputs.setDistrict(item.getDistrict());
